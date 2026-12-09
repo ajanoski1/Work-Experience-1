@@ -1,5 +1,8 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
+const formLoadedAt = document.getElementById('formLoadedAt');
+formLoadedAt.value = Date.now().toString();
+
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();

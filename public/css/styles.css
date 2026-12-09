@@ -230,6 +230,11 @@ img {
 
 /* Home hero */
 
+.honeypot {
+  position: absolute;
+  left: -9999px;
+}
+
 .hero {
   background: var(--ink);
   color: var(--white);
